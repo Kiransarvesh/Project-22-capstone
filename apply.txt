@@ -1,0 +1,17 @@
+[0m[1maws_s3_bucket.log_archive: Refreshing state... [id=kiransarvesh-sudhagar-14194444-project22][0m
+[0m[1maws_s3_bucket_lifecycle_configuration.lifecycle: Refreshing state... [id=kiransarvesh-sudhagar-14194444-project22][0m
+[0m[1mdata.aws_iam_policy_document.https_only: Reading...[0m[0m
+[0m[1maws_s3_object.syslog: Refreshing state... [id=kiransarvesh-sudhagar-14194444-project22/logs/syslog.log][0m
+[0m[1mdata.aws_iam_policy_document.https_only: Read complete after 0s [id=39895154][0m
+[0m[1maws_s3_bucket_policy.https_only: Refreshing state... [id=kiransarvesh-sudhagar-14194444-project22][0m
+
+[0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
+
+[0mTerraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.
+[0m[1m[32m
+Apply complete! Resources: 0 added, 0 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0mbucket_name = "kiransarvesh-sudhagar-14194444-project22"
